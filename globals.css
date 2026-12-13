@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-white text-ink font-body antialiased}
+h1,h2,h3{@apply font-display tracking-tight}
+:focus-visible{outline:2px solid #2340C8;outline-offset:2px}
+.btn{@apply inline-block px-5 py-3 font-semibold transition-colors}
+.btn-primary{@apply btn bg-ultra text-white hover:bg-ink}
+.btn-wa{@apply btn bg-signal text-ink hover:bg-white}
+.input{@apply w-full border border-steel/40 px-3 py-2 bg-white focus:border-ultra}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
